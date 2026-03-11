@@ -61,7 +61,7 @@ Sửa file `src/JiraTeamDashboard.Console/appsettings.Development.json`:
 ```json
 {
   "Jira": {
-    "BaseUrl": "https://jira.kohyoung.com",
+    "BaseUrl": "https://jira.com",
     "Username": "your-username",
     "Password": "your-personal-access-token",
     "StoryPointField": "customfield_10016",
@@ -93,6 +93,20 @@ dotnet run --project src/JiraTeamDashboard.Console -- --board-id 456
 ```bash
 dotnet test
 ```
+
+## Tutorials — Học qua project
+
+Mỗi tutorial giải thích 1 concept, dùng code trong project làm ví dụ, kèm bài tập thực hành.
+
+| # | Chủ đề | File | Áp dụng trong project |
+|---|--------|------|----------------------|
+| 01 | [Single Responsibility Principle](./tutorials/01-single-responsibility.md) | Tách class theo trách nhiệm | SprintReportService, JiraServerClient, ConsoleReportGenerator |
+| 02 | [Dependency Inversion Principle](./tutorials/02-dependency-inversion.md) | Core không phụ thuộc Infrastructure | IJiraClient interface, Mock trong test |
+| 03 | [Strategy Pattern](./tutorials/03-strategy-pattern.md) | Thêm format mới không sửa code cũ | IReportGenerator + implementations |
+| 04 | [Composition Root & DI Container](./tutorials/04-composition-root.md) | Nối tất cả thành phần lại | Program.cs, ServiceCollection |
+| 05 | [Unit Testing với Mocks](./tutorials/05-unit-testing-with-mocks.md) | Test không cần Jira server | Moq, FluentAssertions, xUnit |
+
+**Thứ tự đọc:** 01 → 02 → 03 → 04 → 05 (mỗi tutorial link đến bài tiếp theo)
 
 ## SOLID Principles áp dụng trong project
 
