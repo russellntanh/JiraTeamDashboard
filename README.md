@@ -61,7 +61,7 @@ Sửa file `src/JiraTeamDashboard.Console/appsettings.Development.json`:
 ```json
 {
   "Jira": {
-    "BaseUrl": "https://jira.kohyoung.com",
+    "BaseUrl": "https://jira.com",
     "Username": "your-username",
     "Password": "your-personal-access-token",
     "StoryPointField": "customfield_10016",
